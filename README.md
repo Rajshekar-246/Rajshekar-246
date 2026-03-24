@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Maloth Rajashekar 👋<br>A passionate Software Developer and Machine Learning Enthusiast with a strong foundation in full-stack development, data-driven systems, and intelligent applications.<br><br>I enjoy building systems that are not just functional, but also smart, adaptive, and scalable—combining software engineering with Machine Learning (ML) and Natural Language Processing (NLP) to solve real-world problems.
+Hi, I’m Maloth Rajashekar 👋<br>A passionate Software Developer and Machine Learning Enthusiast with a strong foundation in full-stack development, data-driven systems, and intelligent applications.<br><br>I enjoy building systems that are not just functional, but also smart, adaptive, and scalable—combining software engineering with Machine Learning (ML) and Natural Language Processing (NLP) to solve real-world problems.<br><br> I enjoy Solving the Data structure Problems and Working on new Algoritms every day.
 
 
 ## 🌐 Socials:
